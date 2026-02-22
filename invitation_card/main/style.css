@@ -1,0 +1,124 @@
+/* Center everything */
+* {
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background with soft gradient */
+body {
+  background: linear-gradient(135deg, #ffe9ed 0%, #fff5f5 100%);
+  min-height: 100vh;
+  /* background-image: url(birth.jfif); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Card (Glass effect applied here) */
+.border {
+  border: 3px solid #e87da6;
+  border-radius: 15px;
+  padding: 20px;
+  display: inline-block;
+  max-width: 380px;
+
+  /* GLASS EFFECT */
+  background: rgba(225, 149, 167, 0.331);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(10px);
+
+   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); 
+}
+
+/* Heading Styling */
+.name {
+  font-family: Pacifico, Inter, sans-serif;
+  font-size: 30px;
+  line-height: 1;
+  color: #d43f63;
+  margin-top: 10px;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.btn h3 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom: 10px;
+}
+
+.l1, .l2, .l3 {
+  margin: 10px 0;
+  color: #333;
+}
+
+/* Input + Button */
+.sub2 input {
+  padding: 8px;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.sub1 {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(80deg, #ff7aa2, #ffb86b);
+  color: white;
+  font-weight: bold;
+  margin-top: 8px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* CONFETTI */
+.confetti-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.confetti {
+  position: absolute;
+  top: -40px;
+  width: 12px;
+  height: 18px;
+  opacity: 0.95;
+  border-radius: 1px;
+  animation-name: fall;
+  animation-fill-mode:forwards;
+  backface-visibility: hidden;
+} 
+
+@keyframes fall {
+  0% {
+    transform: translateY(-40px) rotate(0deg) translateX(0);
+  }
+  100% {
+    transform: translateY(110vh) rotate(720deg) translateX(var(--sway));
+  }
+}
+
+/* Small screen support */
+/* @media (max-width:380px) {
+  .confetti {
+    width: 10px;
+    height: 14px;
+  }
+} */
+
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;  
+  z-index: -2;         
+}
+
+
